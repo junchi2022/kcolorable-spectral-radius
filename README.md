@@ -14,7 +14,7 @@ $$
 
 这里的 $p$-谱半径是多项式 $r!\sum_{e\in E(G)}\prod_{v\in e}x_v$ 在约束 $\sum_v |x_v|^p=1$ 下的上确界。Lean 将上述不等式与取等刻画合为一个声明 `KColorable.main_theorem`。[命题与定义](Challenge.lean) · [主定理证明](KColorable/MainTheorem.lean)
 
-证明依据**优化稿定理 1.2**，统一处理 $r\ge 3$ 和 $p\ge 1$。[arXiv v1 定理 1.3](https://arxiv.org/abs/2605.14755v1) 陈述的是 $r\ge 4$ 的情形，$r=3$ 的结论此前由 Kang、Nikiforov 和 Yuan 证明。本文档中的极值上界指与 $Q_k^r(n)$ 的比较；公开版另给出的显式数值上界及其色数推论不在此次形式化范围内。
+Lean 形式化依据[优化稿（2026 年 10 月 8 日，PDF）](docs/kcolorable_optimized_manuscript.pdf)中的定理 1.2，统一处理 $r\ge 3$ 和 $p\ge 1$。[arXiv v1 定理 1.3](https://arxiv.org/abs/2605.14755v1) 陈述的是 $r\ge 4$ 的情形，$r=3$ 的结论此前由 Kang、Nikiforov 和 Yuan 证明。本文档中的极值上界指与 $Q_k^r(n)$ 的比较；公开版另给出的显式数值上界及其色数推论不在此次形式化范围内。
 
 ## 证明中形式化的主要结论
 
