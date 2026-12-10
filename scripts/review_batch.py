@@ -67,7 +67,7 @@ def main() -> int:
     output = ROOT / f"lean_review_{kind}_{stamp}.zip"
     conclusion = (
         "主定理已通过完整命题类型检查和公理审计。"
-        if main_checked else "本次验证覆盖下列定理。论文主定理1.3及已有的三阶情形尚待完整类型检查和公理审计。"
+        if main_checked else "本次验证覆盖下列定理。优化稿主定理 1.2 尚待完整类型检查和公理审计。"
     )
     numbering = files[ROOT / "docs/paper_numbering_zh.md"].decode("utf-8")
     if main_checked:

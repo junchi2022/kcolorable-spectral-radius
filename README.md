@@ -1,6 +1,6 @@
 # 可染色均匀超图 p-谱半径 · Palomar 迁移记录
 
-当前投稿编号统一使用[arXiv v1 与 Lean 声明逐项对照](docs/paper_numbering_zh.md)。
+迁移前的 Lean 工程即以 2026 年 10 月 8 日优化稿定理 1.2 为直接证明来源。两个版本的编号见[优化稿、arXiv v1 与 Lean 声明对照](docs/paper_numbering_zh.md)。
 
 ## 基线与登记范围
 
@@ -33,7 +33,7 @@ python -X utf8 scripts/review_batch.py
 
 定义合同保留原三文件摘要及新摘要。三份文件的定义体与命题体逐字保留，更改涉及 module、public import、导出的定义体可见性。190 个公开定理名以 docs/exported_theorems.json 固定。静态报告另列 77 个私有辅助定理，私有名称限于各模块，使用到它们的公开定理由 Lean 传递检查。Solution 仅重导出原声明。允许公理限于 propext、Classical.choice、Quot.sound。Challenge 的单个 sorry 只出现在声明侧。最终验证状态见 STATUS.json 及 verification 下的对应日志。
 
-formalization.yaml 将来源关系记为 adapts。登记结论对应公开版定理 1.3，并覆盖已知的三阶情形。Lean 实现的是作者专为极值比较及取等刻画优化的证明。显式数值上界（定理 1.4）和色数推论（推论 1.5）在本次形式化范围之外。论文作者已按来源填写。形式化作者为 Xizhi Liu 和 Junchi Luo，维护者为 Junchi Luo。工程采用 Apache-2.0，正文见根目录 LICENSE。人工审阅情况待确认。GitHub 公开、推送和外部提交需另行授权。
+formalization.yaml 将直接证明来源（优化稿）记为 formalizes，将公开的 arXiv v1 记为 adapts。登记结论对应公开版定理 1.3，并覆盖已知的三阶情形。Lean 实现的是作者专为极值比较及取等刻画优化的证明。arXiv v1 的显式数值上界（定理 1.4）和色数推论（推论 1.5）在本次形式化范围之外。论文作者已按来源填写。形式化作者为 Xizhi Liu 和 Junchi Luo，维护者为 Junchi Luo。工程采用 Apache-2.0，正文见根目录 LICENSE。人工审阅情况待确认。GitHub 公开、推送和外部提交需另行授权。
 
 - [论文](https://arxiv.org/abs/2605.14755)
 - [Palomar 规范](https://github.com/PalomarRegistry/PalomarPolicy/blob/main/CONTRIBUTING.md)
