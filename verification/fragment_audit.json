@@ -1,0 +1,956 @@
+{
+  "scope": "all_exported_solution_theorems",
+  "main_theorem_verified": false,
+  "result": "passed_fragment_build_and_axiom_audit",
+  "axioms": {
+    "KColorable.averaging_gain_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.averaging_gain_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.paired_switch_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.paired_switch_pos_of_factors": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.one_sided_gain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.old_new_size_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "KColorable.gap_two_square_gain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.leading_bracket_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.prefixSum_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.telescoping_range": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.abel_range": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.sum_strict_of_one_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.bernoulli_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.balanced_classSize_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.isomorphic_complete_of_balanced": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.balanced_isomorphism": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.mem_completeColorable_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.completeColorable_uniform": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.completeColorable_proper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.subgraph_of_coloring": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.polyform_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.polyform_mono_on_nonnegative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.lpMass_abs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.not_maximizer_of_improvement": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.weighted_tail_decomposition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.boundary_bracket_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.boundary_positive_of_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.boundary_difference_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.boundary_flux_weight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.boundary_flux_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.boundary_flux_trace": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.boundary_point_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.boundary_estimate_of_points": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.boundaryYPoint_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.boundaryYPoint_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.boundaryYPoint_add": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.boundaryX_reflected": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.boundaryQ_le_beta_pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.boundaryYPoint_antitone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.boundary_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.sum_classSize": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.exists_classSize_ge_rank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.coefficientF_one_zero_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.coefficient_ordering": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.coefficientStep_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.coefficientF_self": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.coefficientF_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.coefficientF_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.coefficientStep_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.coefficientStep_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.mem_colorFiber": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.polyform_complete_layer_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.color_swap_polyform_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.complete_maximizer_eq_of_swap_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.complete_positivity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.strict_subgraph": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.coefficient_sign_threshold": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.descartes_ray": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.exists_extremalColoring": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.spectral_bound_and_equality_of_balance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.main_of_extremal_balanced": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.no_extremal_gap_of_layers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.extremal_balanced_of_layer_goals": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.smoothing_polyform_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.smoothing_weighted_gain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.orderedLayer_mono_on_nonnegative": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.smoothing_polyform_strict_of_layers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.lpMass_split_two_roots": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.smoothing_root_of_constant_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.recolor_smoothing_data": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.orderedLayer_mass_root": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.orderedLayer_two_mass_roots": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.smoothing_strict_with_root_weights": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.full_layer_balance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.orderedLayer_univ_swap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.completeColorable_nonempty_of_two_colors": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.mass_lower_from_vertex_move": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.extremal_class_mass_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.extremal_local_hypothesis_of_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.exists_smoothing_block_of_class_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.extremal_balanced_of_two_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.impossible_gap_of_mass_and_move": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.main_of_two_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.one_sided_layer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.boundary_estimate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.orderedLayer_congr_on": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.orderedLayer_sub_of_one_change": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.pure_cross_layer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.extremal_balanced": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.main_theorem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.local_total_mass_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.high_tail_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.high_tail_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.low_tail_factorization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.low_tail_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.low_prefix_ratio_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.low_middle_prefix_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.local_ratio_of_structural_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.blockMonomial_eq_massTerm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.mass_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.mass_switch_nondec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.strict_mass_switch": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.lpMass_swap_midpoint_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.polyform_le_of_mass_le_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.exists_strict_recolor_of_small_class": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.min_class": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.weight_ratio_of_choose_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.recolor_polyform_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.monoLayer_mono_size": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.one_sided_layer_of_full_layer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.one_vertex_move_choose_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.one_vertex_move": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.opposite_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.equal_weight_of_equal_class_size": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.polyform_swap_midpoint_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.spectralRadius_pos_of_nonempty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.exists_positive_edge_of_maximizer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.complete_edge_through_pair_of_positive_edge": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.pair_edge_contribution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.complete_pairCoefficient_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.boundary_power_moment_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.pureCross_scaled_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.pureCross_boundary_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.fullLayer_eq_pureCross_add_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.pureCrossLayer_eq_oneSided_of_small_block": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.pureCrossLayer_le_of_small_block": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.boundary_scaled_sum_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.pure_cross_of_one_sided": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.pureCrossLayer_two_factor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.pureCrossLayer_two_comparison": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.rpow_skew_factorization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.rpow_skew_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.strict_paired_mass_gain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.block_root_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.swap_roots_preserve_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.smoothing_roots_preserve_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.inverse_parameter_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.completeColorable_subset_recolor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.exists_new_edge_of_recolor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.boundary_331_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.corrected_formula_331": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.omitted_formula_331": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.omitted_formula_is_not_identity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.truncation_counterexample_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.truncation_counterexample_at_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.truncation_counterexample_at_infinity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.rank_two_linear_layer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.residue_classSize_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.residue_color_balanced": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.lpMass_scale_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.polyform_scale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.polyform_le_spectralRadius_mul_norm_pow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.spectralRadius_mono_of_subset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.spectralRadius_le_completeColorable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.polyform_lt_of_ssubset_on_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.spectralRadius_lt_of_positive_maximizers": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.strict_subgraph_of_complete_positivity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.lpMass_permute": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.polyform_permute": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.isomorphic_spectralValues_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.isomorphic_spectralRadius_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.cutoff_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.le_cutoff_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.le_cutoff_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.truncation_saturation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.saturation_after_cutoff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.stopLoss_at_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.stopLoss_at_one_strict_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.stop_loss_power": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.complete_polyform_eq_swap_of_color_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.complete_polyform_le_swap_of_color_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.complete_polyform_le_swap_of_zero_class": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.switchCoeff_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.switchCoeff_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.switchCoeff_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.switch_polyform_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.switchedVector_preserves_lpMass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.massPairValue_le_switch": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.massPairValue_rank_sub_one_strict": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.switch_rect_sum_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.switch_rect_sum_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.orderedLayer_union": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.orderedLayer_of_constant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.twoBlock_layer_expansion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.continuous_lpMass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.continuous_polyform": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.feasible_set_nonempty": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.feasible_set_compact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.polyform_le_coordinate_abs": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "KColorable.variational_specification": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

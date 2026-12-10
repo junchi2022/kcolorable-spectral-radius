@@ -1,0 +1,4 @@
+$ lake build Solution
+Build completed successfully (8995 jobs).
+
+EXIT_CODE=0

@@ -1,0 +1,4 @@
+$ lake env lean -DwarningAsError=true .lake\ExactPaperTheoremCheck.lean
+'KColorable.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+EXIT_CODE=0

@@ -1,0 +1,50 @@
+version: v0.4
+project:
+  name: The spectral radius of k-colorable uniform hypergraphs
+  description: >-
+    For r ≥ 3, k ≥ 2, p ≥ 1 and n > (r−1)k, the balanced complete k-colorable
+    r-uniform hypergraph maximizes the p-spectral radius. Equality characterizes
+    it up to a permutation of the vertices. The Lean development follows the authors’ optimized proof of this extremal result.
+  authors: [Xizhi Liu, Junchi Luo]
+  responsible_maintainers: [Junchi Luo]
+  license: Apache-2.0
+classification:
+  arxiv: [math.CO]
+  msc2020: [05C65, 05C50]
+sources:
+  - title: The spectral radius of k-chromatic r-graphs
+    authors: [Xizhi Liu, Junchi Luo]
+    id: arXiv:2605.14755v1
+    location: https://arxiv.org/abs/2605.14755v1
+    type: paper
+    relationship: adapts
+    note: The source result is Theorem 1.3. For the Lean development the authors optimized the proof specifically for the extremal comparison and its equality case. Kang, Nikiforov and Yuan previously established the case r = 3. Liu and Luo resolve the remaining cases r ≥ 4.
+status:
+  scope: The extremal comparison and both directions of the equality characterization. The separate explicit numerical bound (Theorem 1.4) and its chromatic corollary (Corollary 1.5) are outside this formalization.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: agent
+      framework: Codex
+      tool_setup: AI-assisted migration of the existing Lean proof, construction of Challenge and adaptation of audits.
+      models: [GPT-6]
+      cost: {wall_time: not tracked, spend_usd: not tracked, hardware: local Windows machine}
+      prompting_notes: Followed the authors’ supplied handover and existing proof development.
+  spend_usd: not tracked
+  notes: Earlier model identities and individual formalization contributions await confirmation.
+fidelity:
+  divergences: The formal domain allows empty color classes. Theorem 1.3 states r ≥ 4; the Lean statement also includes the known r = 3 case. Intermediate claims are organized around the optimized proof. The numbered references in docs/paper_numbering_zh.md locate related statements in the public paper and specify differences in hypotheses, conclusions, and proof direction.
+review:
+  status: Human review of this migration awaiting confirmation
+  reviewers: []
+  notes: Codex compared the current Challenge with arXiv:2605.14755v1, Section 1 and Theorem 1.3, and checked the Solution entry point. The real parameter includes p = 1, the order threshold is strict, and equality is equivalent to vertex-permutation isomorphism. Human review remains unconfirmed.
+alignment:
+  namespace: KColorable
+  statements:
+    - source: Theorem 1.3 (r ≥ 4) and the previously known r = 3 case
+      lean: KColorable.main_theorem
+      module: Solution
+      status: proved
+      note: The exact type and axioms passed Lean 4.19.0 and 4.35.0-rc2 checks. Registry Comparator verification is pending.

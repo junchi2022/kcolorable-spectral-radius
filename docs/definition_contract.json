@@ -1,0 +1,16 @@
+{
+  "purpose": "Detect accidental weakening of the fixed mathematical definitions and the paper target. This is an integrity check, not a proof of semantic fidelity.",
+  "sha256": {
+    "KColorable/Definitions.lean": "1a1c16b11bc378b160dc6e9467b68d940a9c180dfaa75f104647139669f5410b",
+    "KColorable/MainStatement.lean": "b899d118f5f069197f1610538b63c4edffb429b67e55ebfec16f85617572130d",
+    "KColorable/LocalDefinitions.lean": "48154d6a14c2e06c1dc1454a637fd8d432890a5cd4172ef8ad611d880045f064",
+    "Challenge.lean": "7d226f3917f2a6b5ee15efa14847685c2a2c45b660f23117ce972dcb521e2087"
+  },
+  "baseline_sha256": {
+    "KColorable/Definitions.lean": "5941a38b90725926dab9b622a9dc39f535a3ddab5a49c94b1d36a75edbd5f4d3",
+    "KColorable/MainStatement.lean": "fee1191f5b558f586d10ea294b2160a26a72c5ae86d912ab87d9a5491af78771",
+    "KColorable/LocalDefinitions.lean": "c948ed0fa068e8db7d23c1d1376bc836e26da8e6acf507e59ae9bdfe16ed5214"
+  },
+  "review": "Compared to the 4.19.0 archive: only module headers, public imports and the exposed public section changed. Mathematical declaration bodies are identical.",
+  "challenge_review": "All 15 declaration bodies in Challenge, including MainStatement, matched the baseline texts. Its only import is Mathlib."
+}

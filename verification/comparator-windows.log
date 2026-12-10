@@ -1,0 +1,2 @@
+error: `lake comparator` sandboxes the code it checks with `bwrap`, which needs Linux namespaces.
+EXIT_CODE=2

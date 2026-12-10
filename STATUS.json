@@ -1,0 +1,28 @@
+{
+  "target_toolchain": "leanprover/lean4:v4.35.0-rc2",
+  "baseline_main_verified": true,
+  "challenge_build": "passed",
+  "solution_build": "passed",
+  "target_axiom_audit": "passed",
+  "clean_rebuild": "passed",
+  "comparator": "blocked_windows_bwrap_requires_linux",
+  "formalization_metadata": "passed",
+  "public_submission": "not_authorized",
+  "target_main_verified": true,
+  "exported_theorems_checked": 190,
+  "private_helpers_listed": 77,
+  "solution_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "windows_supplemental_replay": {
+    "checker": "bundled con-ron, Lean 4.35.0-rc2",
+    "verified": true,
+    "accepted_declarations": 19645
+  },
+  "registry_independent_replay": "pending_linux",
+  "clean_exact_type_and_axiom_audits": "passed",
+  "clean_dependency_cache": "shared pinned third-party packages; all project modules rebuilt",
+  "ready_for_registry": false
+}

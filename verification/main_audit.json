@@ -1,0 +1,12 @@
+{
+  "main_theorem_verified": true,
+  "target": "KColorable.MainStatement",
+  "result": "passed_exact_main_type_and_axiom_audit",
+  "axioms": {
+    "KColorable.main_theorem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

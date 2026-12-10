@@ -1,0 +1,42 @@
+name: Verify Lean development
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      authorization_relationship:
+        description: "For full public preflight, enter your actual authorization relationship"
+        required: false
+        type: string
+permissions:
+  contents: read
+jobs:
+  proof:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@38fbc41a8c28c4cbaec22d7f7de508ec2e7c0dd9
+        with:
+          build: false
+      - run: lake exe cache get
+      - run: python3 scripts/audit.py
+      - run: python3 scripts/check_main.py
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y bubblewrap
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+          lake comparator --config comparator.json
+
+  registry-preflight:
+    if: github.event_name == 'workflow_dispatch' && inputs.authorization_relationship != ''
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: e54accd4d2753bddebc7a485cad6f6ca73ec6df5
+      request_id: kcolorable01
+      mode: full
+      options: >-
+        ${{ format('{{"project_path":".","comparator_config_path":"comparator.json","authorization_relationship":{0}}}', toJSON(inputs.authorization_relationship)) }}

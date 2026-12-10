@@ -1,0 +1,17 @@
+Clean Windows build; only third-party .lake/packages shared.
+Inputs (path, NUL, raw SHA-256 concatenated): 56469dee589aed25f8e4e93d5dd4ad216e4e2418cc1513510202c678ea141640
+clean-build
+✔ [9001/9004] Built KColorable (20s)
+✔ [9003/9004] Built Solution (20s)
+Build completed successfully (9004 jobs).
+EXIT_CODE=0
+clean-audit
+'KColorable.polyform_le_coordinate_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KColorable.variational_specification' depends on axioms: [propext, Classical.choice, Quot.sound]
+All exported proof declarations passed the axiom audit. check_main.py checks the exact headline type.
+EXIT_CODE=0
+clean-main
+Build completed successfully (8995 jobs).
+'KColorable.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+The exact MainStatement passed Lean checking and the configured axiom audit.
+EXIT_CODE=0

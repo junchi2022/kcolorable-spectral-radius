@@ -1,0 +1,6 @@
+$ lake build
+⚠ [8977/9004] Replayed Challenge
+warning: Challenge.lean:71:8: declaration uses `sorry`
+Build completed successfully (9004 jobs).
+
+EXIT_CODE=0

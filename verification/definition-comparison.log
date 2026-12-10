@@ -1,0 +1,2 @@
+Identical statement-side definitions: ['Hypergraph', 'IsUniform', 'Monochromatic', 'ProperColoring', 'Colorable', 'completeColorable', 'residueColor', 'balancedComplete', 'Isomorphic', 'polyform', 'lpMass', 'Feasible', 'spectralValues', 'spectralRadius', 'MainStatement']
+All three contract files have identical text from set_option autoImplicit onward.

@@ -1,0 +1,5 @@
+72 Lean files passed. Challenge: 74 lines, 2528 bytes.
+load_comparator_config: {'challenge_module': 'Challenge', 'solution_module': 'Solution', 'theorem_names': ['KColorable.main_theorem'], 'definition_names': [], 'permitted_axioms': ['propext', 'Quot.sound', 'Classical.choice']}
+load_formalization_metadata: passed
+License: Apache-2.0 (PalomarTemplate text)
+EXIT_CODE=0

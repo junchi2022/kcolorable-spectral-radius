@@ -1,0 +1,6 @@
+lake env leanexport Solution -- KColorable.main_theorem
+EXPORT_EXIT=0
+con-ron --verified --jobs=2 .lake/main-proof.ndjson
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 19645 declarations (--verified)
+CHECKER_EXIT=0
