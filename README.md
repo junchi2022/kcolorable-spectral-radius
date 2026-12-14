@@ -2,6 +2,8 @@
 
 这个 Lean 4 项目形式化了 Xizhi Liu 和 Junchi Luo 优化稿中的极值定理。在所有具有给定顶点数的 $k$-可染色 $r$-均匀超图中，均衡完全 $k$-可染色超图达到最大的 $p$-谱半径，并且在同构意义下是唯一的极值超图。
 
+优化稿定理 1.2 的 Lean 形式化已在 Palomar 登记为 [PALOMAR-2026-12-14-000051 v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-14-000051&version=1)，对应[登记时的源码 `1671c2f`](https://github.com/junchi2022/kcolorable-spectral-radius/tree/1671c2f7369e7c62f8445afd313ba38a6d8f87ba)。
+
 ## 主定理
 
 设 $r\ge 3$、$k\ge 2$、$p\ge 1$ 且 $n>(r-1)k$。把 $n$ 个顶点划分成 $k$ 个大小相差至多 $1$ 的色类，取所有与至少两个色类相交的 $r$ 元子集为边，记所得超图为 $Q_k^r(n)$。对任意有 $n$ 个顶点的 $k$-可染色 $r$-均匀超图 $G$，都有
